@@ -15,9 +15,7 @@ concurrency:
 
 jobs:
   validate:
-    # ubuntu-latest moved to 26.04, which the pinned Playwright cannot install
-    # Chromium on. Stay on 24.04 until Playwright is upgraded.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v7
